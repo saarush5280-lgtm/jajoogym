@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FitLife Gym</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* ===== HOMEPAGE HERO DESIGN ===== */
+        .hero {
+            background: linear-gradient(135deg, #ff5733, #ffbd69);
+            color: #fff;
+            text-align: center;
+            padding: 120px 20px 60px 20px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            position: relative;
+            margin: 40px auto;
+            max-width: 1000px;
+            backdrop-filter: blur(5px);
+        }
+
+        .hero h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+        }
+
+        .hero p {
+            font-size: 1.2em;
+            line-height: 1.6;
+            max-width: 700px;
+            margin: 0 auto 30px auto;
+            text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+        }
+
+        /* START BUTTON IN HERO */
+        .hero .button {
+            font-size: 1.1em;
+            padding: 14px 32px;
+        }
+
+        /* Floating cards container */
+        .cards-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 25px;
+            max-width: 1000px;
+            margin: 50px auto 0 auto;
+            padding: 0 10px;
+        }
+
+        /* Individual translucent cards */
+        .card-hover {
+            background: rgba(30, 30, 30, 0.85);
+            color: #fff;
+            height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            border-radius: 15px;
+            font-weight: 600;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+            transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+            cursor: pointer;
+            text-decoration: none;
+            backdrop-filter: blur(5px);
+        }
+
+        .card-hover:hover {
+            transform: translateY(-10px) scale(1.05);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+            background: rgba(20, 20, 20, 0.95);
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="programs.html">Programs</a>
+    <a href="membership.html">Membership</a>
+    <a href="trainers.html">Trainers</a>
+    <a href="schedule.html">Schedule</a>
+    <a href="testimonials.html">Testimonials</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<!-- HERO SECTION -->
+<div class="hero">
+    <h1>Welcome to FitLife Gym</h1>
+    <p>Achieve your fitness goals with expert guidance, modern equipment, and personalized workout plans. Join us today and transform your life!</p>
+    <a href="programs.html" class="button">Start Exploring →</a>
+</div>
+
+<!-- FLOATING CARDS FOR SECTIONS -->
+<div class="cards-container">
+    <a href="about.html" class="card-hover">About Us ℹ️</a>
+    <a href="programs.html" class="card-hover">Programs 🏋️</a>
+    <a href="membership.html" class="card-hover">Membership 💳</a>
+    <a href="trainers.html" class="card-hover">Trainers 👨‍🏫</a>
+    <a href="schedule.html" class="card-hover">Schedule 📅</a>
+    <a href="testimonials.html" class="card-hover">Testimonials 🌟</a>
+    <a href="contact.html" class="card-hover">Contact 📞</a>
+</div>
+
+<!-- FOOTER -->
+<footer>© 2026 FitLife Gym</footer>
+
+</body>
+</html>
